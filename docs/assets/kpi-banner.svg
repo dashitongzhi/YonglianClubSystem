@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 172" width="100%" role="img" aria-label="YonglianClub Core Outcomes">
+  <defs>
+    <filter id="s" x="-6%" y="-10%" width="112%" height="126%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.04"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="172" rx="16" fill="#F8FAFC"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="170.5" rx="15.25" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <g transform="translate(20, 20)" filter="url(#s)">
+    <rect width="275" height="132" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="22" y="34" fill="#64748B" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Segoe UI',sans-serif" font-size="13" font-weight="600">AI 潮汐负载均衡定价</text>
+    <text x="22" y="80" fill="#0F172A" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5">+15%~25%</text>
+    <text x="22" y="110" fill="#64748B" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12.5">非高峰时段利用率目标提升 · 削峰填谷</text>
+  </g>
+
+  <g transform="translate(315, 20)" filter="url(#s)">
+    <rect width="275" height="132" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="22" y="34" fill="#64748B" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Segoe UI',sans-serif" font-size="13" font-weight="600">弹性收益沙盘测算</text>
+    <text x="22" y="80" fill="#1E3A8A" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5">+10%~18%</text>
+    <text x="22" y="110" fill="#64748B" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12.5">同等物理容量下日均场馆营收净增</text>
+  </g>
+
+  <g transform="translate(610, 20)" filter="url(#s)">
+    <rect width="275" height="132" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="22" y="34" fill="#64748B" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Segoe UI',sans-serif" font-size="13" font-weight="600">纸质评戏 AI 结构化拆解</text>
+    <text x="22" y="80" fill="#0F172A" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5">-80% 工时</text>
+    <text x="22" y="110" fill="#64748B" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12.5">老年手写评戏一键入账 · 口碑自动汇总</text>
+  </g>
+
+  <g transform="translate(905, 20)" filter="url(#s)">
+    <rect width="275" height="132" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="22" y="34" fill="#64748B" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Segoe UI',sans-serif" font-size="13" font-weight="600">全馆节能与多端同源协同</text>
+    <text x="22" y="80" fill="#1E3A8A" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Segoe UI',sans-serif" font-size="32" font-weight="700">秒级响应</text>
+    <text x="22" y="110" fill="#64748B" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12.5">无人空耗一键关灯 · Web 与多端实时联动</text>
+  </g>
+</svg>
