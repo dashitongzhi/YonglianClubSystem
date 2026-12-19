@@ -43,6 +43,26 @@
 - https://demo1.xxread.top/console/#/home
 - https://www.pgyer.com/yonglianwenti
 
+### 附：对照官方入围/获奖名单的公开仓库实测对比（2026-12-19）
+
+数据来源：官方评审公示页（[apply.orionsheep.com](https://apply.orionsheep.com/index.html)）及各参赛选手公开 GitHub 仓库实测。官网公示共 **25 个入围作品**（OPC方 13、永联方 12），评分权重为：**业务价值 30% / 完成度与可用性 25% / 创新性 20% / 落地可行性 15% / 演示效果 10%**。
+
+> 注：以下只列可核验的公开代码仓库与客观事实，好的地方如实肯定，不夸大也不抹黑。
+
+| 作品 / 仓库 | 官方结果 | 赛道 | 真实技术栈与形态（源码实测） | 公网在线 / 原生 App | 实测短评 |
+|---|---|---|---|---|---|
+| **YonglianClubSystem（本项目）** | **未入围** | 文体中心 | Vue 3 + TS（203 个源码文件）+ Python 零依赖后端（5,693 行 / 21 个测试）+ Flutter 双端原生（99 个 Dart 文件 / 23,147 行） | **有**（`demo1.xxread.top` 实时同源 + Android 签名 APK 蒲公英免密 + iOS IPA） | 全栈上线、真多端同步、可扫码/可下单/可调价，确实是按项目落地标准做的，但可能太偏工程了。 |
+| `No.21` [lushuai-ai/yonglian-club-management](https://github.com/lushuai-ai/yonglian-club-management) | **永联方 三等奖（¥2,000）** | 文体中心（唯一入围的文体俱乐部项目） | Node.js（`server.js`）+ 本地 SQLite + 原生 JS/CSS/HTML（无前端框架） | **无公网 / 无 App**（`server.js` 第 25–33 行硬编码非 `localhost`/`127.0.0.1` 返回 `403 仅允许本机访问`） | 优点是俱乐部预算预占/回补闭环讲得很细，代码实在；局限是仅限本机单机演示、无公网服务、无手机 App。 |
+| [lili2026202620262026-bit/yonglian-venue-ops](https://github.com/lili2026202620262026-bit/yonglian-venue-ops) | 未在公示名单 | 文体场馆运维 | Python + SQLite + JS/CSS + Android（Java） | 线上 `demo.hollytry.cn` 为浏览器单页沙盒（README 自注：*“不同设备和标签页之间互不影响”*） | 场景切得细，也有安卓端；跨设备同步仍需本地起服务。 |
+| [godrong/yonglian-club-demo](https://github.com/godrong/yonglian-club-demo) | 未在公示名单 | 文体俱乐部 | 3KB HTML + 静态 JS/CSS/图片 | 仅静态页（README 自注：*“数据只存在访问者自己的浏览器里”*） | 偏路演静态演示页。 |
+| `No.57` [UworthBetter/feishu-table-agent](https://github.com/UworthBetter/feishu-table-agent) | **OPC方 二等奖（¥5,000）** | 社区物业 | TypeScript + Python 后端 + 22 个 REST 接口 + 7 组单测 + 1,950 条价目规则 | 完整全栈代码（带 `docs` 与 `tests`） | **实打实的硬核工程**，AI 看图/文本 + 确定性规则核价，拿二等奖服气。 |
+| `No.43` [orionsheep/yonglian-park](https://github.com/orionsheep/yonglian-park) | **OPC方 二等奖（¥5,000）** | 景区文旅 | C++ / Objective-C++ / Metal / Python（Mac + iOS 原生 + YOLOX-S 本地推理） | 原生端 + 离线 HTML 游线规划 | **技术栈非常硬核**，实景重建 + 本地视觉推理，拿二等奖实至名归。 |
+| `No.44` [yuxuan6426/yonglian-commercial-ops-skills](https://github.com/yuxuan6426/yonglian-commercial-ops-skills) | 入围未获奖 | 商业项目运营 | 156KB Python/JS 本地脚本 + WorkBuddy `SKILL.md` 套件 | 无后端（主打零部署离线生成 Excel） | **很聪明的轻量化思路**：切中门店月结 Excel 痛点，但无在线系统与并发状态。 |
+| `No.64` [miloquinn/yongrun-zhipei](https://github.com/miloquinn/yongrun-zhipei) | 入围未获奖 | 永润智配 | React 19 + TypeScript + Python 后端 + 多组 pytest | 静态演示视频 + 完整前后端源码 | 工程完成度很高，全流程可追溯。 |
+| `No.68` [1739467001-svg/yonglian-ticket](https://github.com/1739467001-svg/yonglian-ticket) | 入围未获奖 | 景区文旅 | Python Flask + SQLite + Docker + Caddy + GitHub Actions CI | 可容器化部署 | 小而精的真实工具，带完整测试与 CI。 |
+
+**说句实在话**：获奖池里确实有 `No.43`（三维+Metal+YOLOX-S）、`No.57`（合同核价全栈）这种硬核好作品，拿奖完全没话说；但回到**「文体中心」同赛道**对比——按官方写明的「完成度与可用性 25% + 落地可行性 15%」，我们已经把 Web 驾驶舱 + 零依赖后端 + 双端原生 App 全部打通上线并开放公网实测，却连 25 个入围名额都没进，这也是我上面发出那句感慨的原因。代码和线上地址都在这，大家自己看、自己评。
+
 ---
 
 ## 快速体验：在线网址、安装包下载与演示账号
