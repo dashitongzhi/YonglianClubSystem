@@ -43,7 +43,7 @@
 - https://demo1.xxread.top/console/#/home
 - https://www.pgyer.com/yonglianwenti
 
-### 附：痛定思痛——向入围与获奖作品学习
+### 附：痛定思痛——向入围与获奖作品学习（已对作品进行脱敏处理）
 
 | 类别 | 作品分析 | 公网在线 / 移动端 App | 谦虚复盘（向优秀学习） |
 |---|---|---|---|
