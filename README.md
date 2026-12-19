@@ -61,21 +61,20 @@
 
 ### 1. 在线访问与客户端下载
 
-| 体验入口 | 获取方式 / 地址 | 说明 |
+| 体验入口 | 获取方式 / 地址 |
+|---|---|
+| **PC Web 运营指挥驾驶舱** | [https://demo1.xxread.top/console/](https://demo1.xxread.top/console/) |
+| **Android 移动端安装包（APK）** | [GitHub Releases](https://github.com/dashitongzhi/YonglianClubSystem/releases/latest) · [蒲公英直链](https://www.pgyer.com/yonglianwenti) |
+| **iOS 移动端安装包（IPA）** | [GitHub Releases](https://github.com/dashitongzhi/YonglianClubSystem/releases/latest) |
+
+### 2. 演示账号
+
+| 角色 | 账号 | 密码 |
 |---|---|---|
-| **PC Web 运营指挥驾驶舱** | [https://demo1.xxread.top/console/](https://demo1.xxread.top/console/) | 浏览器直接访问，体验全模块数智驾驶舱与 AI 决策引擎 |
-| **Android 移动端安装包（APK）** | [前往 Releases 下载最新 APK](https://github.com/dashitongzhi/YonglianClubSystem/releases/latest) · [蒲公英直链（国内推荐）](https://www.pgyer.com/yonglianwenti) | Android 手机下载后直接安装（蒲公英公开免密），默认连接公网双端同源服务 |
-| **iOS 移动端安装包（IPA）** | [前往 Releases 下载最新 IPA](https://github.com/dashitongzhi/YonglianClubSystem/releases/latest) | 未上架 App Store，可通过 AltStore / SideStore / Sideloadly / Xcode 签名安装至真机 |
-| **双端同源在线 API** | `https://demo1.xxread.top/state` | Web 驾驶舱与手机 App 实时共享同一状态内核，操作毫秒级双向同步 |
-
-### 2. 多角色复核演示账号
-
-| 体验角色 | 账号 | 密码 | 推荐体验端与核心能力 |
-|---|---|---|---|
-| **总部 / 场馆运营总监** | `admin` | `club88` | **PC Web 全模块驾驶舱 + 手机掌上管理台**：AI 动态定价粒子拓扑、2D 数字孪生与一键关灯、纸质评戏 AI 拆解、会员流失促活、全局「运营助手」、手机端巡馆审批与 10 大台账 |
-| **羽毛球俱乐部主理人** | `wang` | `sport03` | **移动端主理人现场工作台**：发起社团活动、活动详情页一键开启现场签到、核对未到名单并注明原因现场补签、经费结项填报与超支风控 |
-| **内部 VIP 会员** | `lin` | `123` | **移动端全权益体验**：持卡感知「AI 运动规划师」、AI 动态定价订场、VIP/次卡自动抵扣、单人多席约课、15 秒动态入场码、零图像刷脸授权、天天戏楼电子评戏 |
-| **基础会员** | `chen` | `sport02` | **移动端新会员成长闭环**：申请加入俱乐部、发起成立新社团、模拟购卡、提交器材报修并实时追踪后台维修工单进度 |
+| **运营总监（管理端）** | `admin` | `club88` |
+| **俱乐部主理人** | `wang` | `sport03` |
+| **VIP 会员** | `lin` | `123` |
+| **基础会员** | `chen` | `sport02` |
 
 ---
 
