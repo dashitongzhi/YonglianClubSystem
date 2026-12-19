@@ -7,6 +7,7 @@
 
 [![Live Web Demo](https://img.shields.io/badge/Live_Demo-Web_指挥驾驶舱在线体验-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://demo1.xxread.top/console/)
 [![Download APK](https://img.shields.io/badge/Download-Android_APK_安装包-1E3A8A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/dashitongzhi/YonglianClubSystem/releases/latest)
+[![Pgyer Download](https://img.shields.io/badge/蒲公英-Android_国内直链下载-1E3A8A?style=for-the-badge&logo=android&logoColor=white)](https://www.pgyer.com/yonglianwenti)
 [![Download IPA](https://img.shields.io/badge/Download-iOS_IPA_安装包-334155?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/dashitongzhi/YonglianClubSystem/releases/latest)
 [![Agentic AI](https://img.shields.io/badge/Agentic_AI-潮汐负载均衡_%2B_双模热备-1E3A8A?style=for-the-badge&logo=openai&logoColor=white)](#四六大-ai-特色引擎算法模型与可量化经营收益)
 [![Privacy First](https://img.shields.io/badge/Privacy-零生物特征落盘_%2B_15s_动态码-334155?style=for-the-badge&logo=shield&logoColor=white)](#三移动端核心体验一机三视角与持卡感知-ai)
@@ -36,7 +37,7 @@
 | 体验入口 | 获取方式 / 地址 | 说明 |
 |---|---|---|
 | **PC Web 运营指挥驾驶舱** | [https://demo1.xxread.top/console/](https://demo1.xxread.top/console/) | 浏览器直接访问，体验全模块数智驾驶舱与 AI 决策引擎 |
-| **Android 移动端安装包（APK）** | [前往 Releases 下载最新 APK](https://github.com/dashitongzhi/YonglianClubSystem/releases/latest) | Android 手机下载后直接安装，默认连接公网双端同源服务 |
+| **Android 移动端安装包（APK）** | [前往 Releases 下载最新 APK](https://github.com/dashitongzhi/YonglianClubSystem/releases/latest) · [蒲公英直链（国内推荐）](https://www.pgyer.com/yonglianwenti) | Android 手机下载后直接安装（蒲公英公开免密），默认连接公网双端同源服务 |
 | **iOS 移动端安装包（IPA）** | [前往 Releases 下载最新 IPA](https://github.com/dashitongzhi/YonglianClubSystem/releases/latest) | 未上架 App Store，可通过 AltStore / SideStore / Sideloadly / Xcode 签名安装至真机 |
 | **双端同源在线 API** | `https://demo1.xxread.top/state` | Web 驾驶舱与手机 App 实时共享同一状态内核，操作毫秒级双向同步 |
 
@@ -141,7 +142,7 @@
       <br/>
       <strong>双端毫秒级同源联动</strong><br/><br/>
       <sub>PC Web 与 iOS / Android 共享统一强一致内核<br/>Web 调价手机秒变价<br/>手机报修 / 评戏 / 签到大屏实时跳动</sub><br/><br/>
-      <a href="https://github.com/dashitongzhi/YonglianClubSystem/releases/latest"><strong>下载 APK / IPA 实机体验</strong></a>
+      <a href="https://github.com/dashitongzhi/YonglianClubSystem/releases/latest"><strong>下载 APK / IPA 实机体验</strong></a> · <a href="https://www.pgyer.com/yonglianwenti"><strong>蒲公英（Android）</strong></a>
     </td>
   </tr>
 </table>
